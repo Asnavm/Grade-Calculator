@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+
+    <!-- Bootstrap Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg px-4 py-3">
+            <div class="container">
+                <span class="navbar-brand fw-bold fs-3">
+                    Grade Calculator
+                </span>
+                <a href="#main" class="btn btn-light px-4 fw-semibold">
+                    Get Started
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero text-center d-flex align-items-center">
+        <div class="container">
+            <span class="badge-tag">Hi, Student</span>
+            <h1 class="display-4 fw-bold mt-3">
+                Smart Grade Calculator
+            </h1>
+            <p class="lead mt-3 mb-4">
+                Easily calculate your Total Marks, Percentage, and Grade.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Section -->
+    <section id=main class="main py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8">
+                    <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+
+                        <div class="row g-0">
+
+                            <!-- Left Side Result Box -->
+                            <div class="col-md-4 left-side d-flex flex-column justify-content-center text-center">
+                                <h4 class="text-primary fw-bold mt-5 mb-4">Your Result</h4>
+
+                                <div class="result-box">
+                                    <h6>Total Marks</h6>
+                                    <p id="total">0</p>
+                                </div>
+
+                                <div class="result-box">
+                                    <h6>Grade</h6>
+                                    <p id="grade">-</p>
+                                </div>
+
+                                <div class="result-box">
+                                    <h6>Percentage</h6>
+                                    <p id="percentage">0%</p>
+                                </div>
+                            </div>
+
+                            <!-- Right Side Form -->
+                            <div class="col-md-8">
+                                <div class="card-body p-4">
+                                    <h3 class="fw-bold mb-4 text-center">
+                                        Score Calculator
+                                    </h3>
+
+                                    <input class="form-control mb-3" type="number" placeholder="English" id="eng">
+
+                                    <input class="form-control mb-3" type="number" placeholder="Maths" id="mat">
+
+                                    <input class="form-control mb-3" type="number" placeholder="Artificial Intelligence" id="ai">
+
+                                    <input class="form-control mb-3" type="number" placeholder="C Programming" id="cp">
+
+                                    <input class="form-control mb-4" type="number" placeholder="Data Science" id="ds">
+
+                                    <div class="text-center">
+                                        <button type="submit" class="btn btn-primary px-5 py-2 fw-semibold"
+                                            onclick="showResult()">
+                                            Calculate Result
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+        <p class="mb-0">
+            © 2026 Grade Calculator | All rights reserved
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript Link -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
